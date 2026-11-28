@@ -9,6 +9,7 @@ def charger_modele():
 modele = charger_modele()
 
 st.title("Prédire une note")
+st.subheader("Cette appli si elle marche est une fierté pour moi")
 heures = st.number_input("Heures de révision", 0.0, 10.0, 3.0)
 
 if st.button("Prédire"):
